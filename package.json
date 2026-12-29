@@ -51,6 +51,7 @@
     "trim-newlines": "^3.0.1",
     "anymatch": {
       "picomatch": "^2.3.2"
-    }
+    },
+    "parse5": "^8.1.1"
   }
 }
